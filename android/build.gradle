@@ -1,0 +1,27 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.mygame.tiltdodge"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.mygame.tiltdodge"
+        minSdk 21
+        targetSdk 34
+    }
+
+    // Que las .so entren tal cual (LibGDX feliz)
+    packaging {
+        jniLibs {
+            useLegacyPackaging true
+        }
+    }
+}
+
+dependencies {
+    implementation project(":core")
+    implementation "com.badlogicgames.gdx:gdx:1.12.1"
+    implementation "com.badlogicgames.gdx:gdx-backend-android:1.12.1"
+}

@@ -1,0 +1,52 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:2:1-18:12
+INJECTED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:2:1-18:12
+MERGED from [com.badlogicgames.gdx:gdx-backend-android:1.12.1] C:\Users\gredz\.gradle\caches\transforms-4\e738bdcee05a146c29d79f523af29ec0\transformed\jetified-gdx-backend-android-1.12.1\AndroidManifest.xml:2:1-13:12
+	package
+		ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:2:11-41
+		INJECTED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:3:5-63
+application
+ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:4:5-17:19
+	android:extractNativeLibs
+		ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:7:9-41
+	android:label
+		ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:5:9-34
+	android:theme
+		ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:6:9-67
+activity#com.mygame.tiltdodge.AndroidLauncher
+ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:8:5-16:20
+	android:screenOrientation
+		ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:11:13-56
+	android:exported
+		ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:10:13-36
+	android:name
+		ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:9:13-44
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:12:13-15:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:13:17-68
+	android:name
+		ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:13:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:14:17-76
+	android:name
+		ADDED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml:14:27-74
+uses-sdk
+INJECTED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml
+INJECTED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml
+MERGED from [com.badlogicgames.gdx:gdx-backend-android:1.12.1] C:\Users\gredz\.gradle\caches\transforms-4\e738bdcee05a146c29d79f523af29ec0\transformed\jetified-gdx-backend-android-1.12.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.badlogicgames.gdx:gdx-backend-android:1.12.1] C:\Users\gredz\.gradle\caches\transforms-4\e738bdcee05a146c29d79f523af29ec0\transformed\jetified-gdx-backend-android-1.12.1\AndroidManifest.xml:5:5-7:41
+	android:targetSdkVersion
+		INJECTED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\gredz\AndroidStudioProjects\TiltDodge\android\src\main\AndroidManifest.xml
+uses-feature#0x00020000
+ADDED from [com.badlogicgames.gdx:gdx-backend-android:1.12.1] C:\Users\gredz\.gradle\caches\transforms-4\e738bdcee05a146c29d79f523af29ec0\transformed\jetified-gdx-backend-android-1.12.1\AndroidManifest.xml:9:5-11:35
+	android:glEsVersion
+		ADDED from [com.badlogicgames.gdx:gdx-backend-android:1.12.1] C:\Users\gredz\.gradle\caches\transforms-4\e738bdcee05a146c29d79f523af29ec0\transformed\jetified-gdx-backend-android-1.12.1\AndroidManifest.xml:10:9-41
+	android:required
+		ADDED from [com.badlogicgames.gdx:gdx-backend-android:1.12.1] C:\Users\gredz\.gradle\caches\transforms-4\e738bdcee05a146c29d79f523af29ec0\transformed\jetified-gdx-backend-android-1.12.1\AndroidManifest.xml:11:9-32
